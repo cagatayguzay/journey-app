@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obilet - Seferler</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="journey-page" class="page">
+    <button id="backBtn" class="back">← Geri</button>
+    <h2 id="route-title">Seferler</h2>
+    <div id="route-info" class="route-info"></div>
+
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Seferler yükleniyor...</p>
+    </div>
+
+    <ul id="journey-list" class="journeys"></ul>
+
+    <p id="journey-error" class="error d-none"></p>
+  </div>
+
+  <script src="journeys.js"></script>
+</body>
+</html>
